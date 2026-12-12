@@ -14,7 +14,12 @@ param(
 $ErrorActionPreference = 'Stop'
 $Pkg = 'com.warehouseapp'
 
-$root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
+$here = Split-Path -Parent $MyInvocation.MyCommand.Path
+$root = $here
+if (-not (Test-Path (Join-Path $root 'WarehouseApp'))) {
+    $maybe = Split-Path -Parent $here
+    if (Test-Path (Join-Path $maybe 'WarehouseApp')) { $root = $maybe }
+}
 if (-not $Apk) {
     $Apk = Join-Path $root 'WarehouseApp\dist\Sklad-1.0-release.apk'
 }
