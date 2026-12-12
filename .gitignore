@@ -29,6 +29,9 @@ WarehouseApp/dist/*.apk
 *.odt
 /*.pdf
 
+# ---- 文档制作脚本与素材（只在开发机保留）----
+/tools/
+
 # ---- 编辑器 / 系统 ----
 .idea/
 .vscode/
