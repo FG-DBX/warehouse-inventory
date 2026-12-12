@@ -1,0 +1,42 @@
+# ---- Python / Django ----
+__pycache__/
+*.py[cod]
+*.sqlite3
+server/db.sqlite3
+server/.pylibs/
+.venv/
+venv/
+
+# ---- 前端 / React Native ----
+node_modules/
+WarehouseApp/android/build/
+WarehouseApp/android/app/build/
+WarehouseApp/android/.gradle/
+WarehouseApp/android/.kotlin/
+WarehouseApp/ios/Pods/
+*.bundle
+*.keystore
+!WarehouseApp/android/app/debug.keystore
+
+# ---- 交付物（体积大，不入库）----
+WarehouseApp/dist/*.apk
+*.apk
+
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+.tmp/
+.npm-cache/
+.npm-shim/
+
+# ---- 文档与中间产物（按需保留）----
+tools/shots/
+tools/_extract*/
+tools/*.log
+WarehouseApp/screenshots/montage.png
+WarehouseApp/screenshots/reload_check.png
+*.orig
+*.rej
