@@ -31,6 +31,21 @@ tools/           скрипты сборки документов и презе�
 
 ## Запуск сервера / 启动服务端
 
+**Самый быстрый способ (Windows)** — один скрипт делает всё
+(venv, зависимости, миграции, демо-данные, запуск):
+
+```powershell
+git clone https://github.com/FG-DBX/warehouse-inventory.git
+cd warehouse-inventory
+.\run-server.ps1
+```
+
+Если PowerShell блокирует скрипты:
+`powershell -ExecutionPolicy Bypass -File .\run-server.ps1`
+Параметры: `-Port 8001`, `-SkipSeed`, `-UseMirror` (зеркало Tsinghua).
+
+**Вручную** (любая ОС):
+
 ```bash
 cd server
 pip install -r requirements.txt
