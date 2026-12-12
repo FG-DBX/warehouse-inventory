@@ -632,8 +632,8 @@ put(tf, "исходный код сервера и клиента / 项目代码
 struct = [
     ("server/", "Django + DRF: модели, API, seed_demo, requirements.txt"),
     ("WarehouseApp/", "React Native: src/, android/, dist/*.apk"),
-    ("docs/", "презентация и отчёты по этапам работы"),
     ("tools/", "скрипты сборки документов и утилиты"),
+    ("Releases", "готовый APK: Sklad-1.0-release.apk"),
 ]
 yy = 2.95
 for name, desc in struct:
