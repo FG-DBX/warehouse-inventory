@@ -1,5 +1,10 @@
 # Управление запасами склада · 仓库库存管理系统
 
+[![Download APK](https://img.shields.io/badge/APK-Download%20v1.0-2ea44f?logo=android&logoColor=white)](https://github.com/FG-DBX/warehouse-inventory/releases/latest)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Django](https://img.shields.io/badge/Django-5.2-092E20?logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![React Native](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=white)](https://reactnative.dev/)
+
 Клиент-серверное приложение для учёта складских запасов: сервер на Django + DRF,
 мобильный клиент на React Native. Курсовой проект, ВлГУ, группа ПРИк-223.
 
@@ -41,12 +46,17 @@ python manage.py runserver 0.0.0.0:8000
 
 **Вариант 1 — готовый APK** (самый быстрый):
 
+Скачать `Sklad-1.0-release.apk` со страницы релизов:
+[releases/latest](https://github.com/FG-DBX/warehouse-inventory/releases/latest)
+
 ```bash
-adb install -r WarehouseApp/dist/Sklad-1.0-release.apk
+adb install -r Sklad-1.0-release.apk
 ```
 
 APK уже содержит нативные библиотеки для arm64 (телефон) и x86_64 (эмулятор),
 адрес API определяется автоматически при запуске.
+Собрать самому: `cd WarehouseApp/android && ./gradlew assembleRelease`
+(подробности — в `WarehouseApp/README.md`).
 
 **Вариант 2 — из исходников** (для отладки, нужен Metro):
 
